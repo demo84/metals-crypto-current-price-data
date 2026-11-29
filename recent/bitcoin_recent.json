@@ -1929,11 +1929,16 @@
             "timestamp": 1795914035,
             "date": "2026-11-29T01:00:35+00:00",
             "price": 59181
+        },
+        {
+            "timestamp": 1795914935,
+            "date": "2026-11-29T01:15:35+00:00",
+            "price": 59178
         }
     ],
     "asset": "bitcoin",
     "timeframe": "recent",
     "days_included": 7,
-    "last_updated": "2026-11-29T01:00:35+00:00",
-    "entries_count": 386
+    "last_updated": "2026-11-29T01:15:35+00:00",
+    "entries_count": 387
 }
