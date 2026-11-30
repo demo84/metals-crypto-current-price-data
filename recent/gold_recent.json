@@ -3799,11 +3799,16 @@
             "timestamp": 1796076036,
             "date": "2026-11-30T22:00:36+00:00",
             "price": 3653.45
+        },
+        {
+            "timestamp": 1796076935,
+            "date": "2026-11-30T22:15:35+00:00",
+            "price": 3653
         }
     ],
     "asset": "gold",
     "timeframe": "recent",
     "days_included": 7,
-    "last_updated": "2026-11-30T22:00:36+00:00",
-    "entries_count": 760
+    "last_updated": "2026-11-30T22:15:35+00:00",
+    "entries_count": 761
 }
