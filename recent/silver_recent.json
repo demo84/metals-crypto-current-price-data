@@ -3544,11 +3544,16 @@
             "timestamp": 1796030136,
             "date": "2026-11-30T09:15:36+00:00",
             "price": 44.21
+        },
+        {
+            "timestamp": 1796031036,
+            "date": "2026-11-30T09:30:36+00:00",
+            "price": 44.19
         }
     ],
     "asset": "silver",
     "timeframe": "recent",
     "days_included": 7,
-    "last_updated": "2026-11-30T09:15:36+00:00",
-    "entries_count": 709
+    "last_updated": "2026-11-30T09:30:36+00:00",
+    "entries_count": 710
 }
