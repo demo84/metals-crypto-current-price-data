@@ -2174,11 +2174,16 @@
             "timestamp": 1796166037,
             "date": "2026-12-01T23:00:37+00:00",
             "price": 0.946404
+        },
+        {
+            "timestamp": 1796166937,
+            "date": "2026-12-01T23:15:37+00:00",
+            "price": 0.947159
         }
     ],
     "asset": "ripple",
     "timeframe": "recent",
     "days_included": 7,
-    "last_updated": "2026-12-01T23:00:37+00:00",
-    "entries_count": 435
+    "last_updated": "2026-12-01T23:15:37+00:00",
+    "entries_count": 436
 }
