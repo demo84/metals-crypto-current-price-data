@@ -3709,11 +3709,16 @@
             "timestamp": 1796234437,
             "date": "2026-12-02T18:00:37+00:00",
             "price": 1334.62
+        },
+        {
+            "timestamp": 1796235337,
+            "date": "2026-12-02T18:15:37+00:00",
+            "price": 1337.4
         }
     ],
     "asset": "platinum",
     "timeframe": "recent",
     "days_included": 7,
-    "last_updated": "2026-12-02T18:00:37+00:00",
-    "entries_count": 742
+    "last_updated": "2026-12-02T18:15:37+00:00",
+    "entries_count": 743
 }
