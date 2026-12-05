@@ -2024,11 +2024,16 @@
             "timestamp": 1796463035,
             "date": "2026-12-05T09:30:35+00:00",
             "price": 1392.34
+        },
+        {
+            "timestamp": 1796463935,
+            "date": "2026-12-05T09:45:35+00:00",
+            "price": 1394.65
         }
     ],
     "asset": "ethereum",
     "timeframe": "recent",
     "days_included": 7,
-    "last_updated": "2026-12-05T09:30:35+00:00",
-    "entries_count": 405
+    "last_updated": "2026-12-05T09:45:35+00:00",
+    "entries_count": 406
 }
