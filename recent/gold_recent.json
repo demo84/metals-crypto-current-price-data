@@ -3599,11 +3599,16 @@
             "timestamp": 1796646640,
             "date": "2026-12-07T12:30:40+00:00",
             "price": 3758.18
+        },
+        {
+            "timestamp": 1796647536,
+            "date": "2026-12-07T12:45:36+00:00",
+            "price": 3758.4
         }
     ],
     "asset": "gold",
     "timeframe": "recent",
     "days_included": 7,
-    "last_updated": "2026-12-07T12:30:40+00:00",
-    "entries_count": 720
+    "last_updated": "2026-12-07T12:45:36+00:00",
+    "entries_count": 721
 }
