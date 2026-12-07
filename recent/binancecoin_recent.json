@@ -2134,11 +2134,16 @@
             "timestamp": 1796670037,
             "date": "2026-12-07T19:00:37+00:00",
             "price": 451.24
+        },
+        {
+            "timestamp": 1796671837,
+            "date": "2026-12-07T19:30:37+00:00",
+            "price": 450.74
         }
     ],
     "asset": "binancecoin",
     "timeframe": "recent",
     "days_included": 7,
-    "last_updated": "2026-12-07T19:00:37+00:00",
-    "entries_count": 427
+    "last_updated": "2026-12-07T19:30:37+00:00",
+    "entries_count": 428
 }
