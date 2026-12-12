@@ -2004,11 +2004,16 @@
             "timestamp": 1797060635,
             "date": "2026-12-12T07:30:35+00:00",
             "price": 449.15
+        },
+        {
+            "timestamp": 1797062442,
+            "date": "2026-12-12T08:00:42+00:00",
+            "price": 448.41
         }
     ],
     "asset": "binancecoin",
     "timeframe": "recent",
     "days_included": 7,
-    "last_updated": "2026-12-12T07:30:35+00:00",
-    "entries_count": 401
+    "last_updated": "2026-12-12T08:00:42+00:00",
+    "entries_count": 402
 }
