@@ -1,23 +1,23 @@
 {
     "prices": {
-        "gold": 3593.23,
-        "silver": 41.06,
-        "platinum": 1310.45,
+        "gold": 3599.61,
+        "silver": 41.13,
+        "platinum": 1309.65,
         "palladium": 1334.3517105588,
         "copper": 0.3149459746,
-        "binancecoin": 448.38,
+        "binancecoin": 448.9,
         "bitcoin": 47023,
         "ethereum": 1519.86,
         "solana": 58.34,
-        "ripple": 0.76163,
-        "cardano": 0.125713,
-        "dogecoin": 0.04932181
+        "ripple": 0.763726,
+        "cardano": 0.12609,
+        "dogecoin": 0.04930628
     },
-    "last_updated": "2026-12-23T05:45:34+00:00",
-    "timestamp": 1798004734,
+    "last_updated": "2026-12-23T06:00:34+00:00",
+    "timestamp": 1798005634,
     "status": "success",
     "market_status": {
         "metals_open": true,
-        "next_metal_open": "2026-12-23T05:45:34+00:00"
+        "next_metal_open": "2026-12-23T06:00:34+00:00"
     }
 }
