@@ -1919,11 +1919,16 @@
             "timestamp": 1798329674,
             "date": "2026-12-27T00:01:14+00:00",
             "price": 49275
+        },
+        {
+            "timestamp": 1798331436,
+            "date": "2026-12-27T00:30:36+00:00",
+            "price": 49375
         }
     ],
     "asset": "bitcoin",
     "timeframe": "recent",
     "days_included": 7,
-    "last_updated": "2026-12-27T00:01:37+00:00",
-    "entries_count": 384
+    "last_updated": "2026-12-27T00:30:36+00:00",
+    "entries_count": 385
 }
