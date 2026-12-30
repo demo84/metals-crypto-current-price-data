@@ -2119,11 +2119,16 @@
             "timestamp": 1798651836,
             "date": "2026-12-30T17:30:36+00:00",
             "price": 0.123987
+        },
+        {
+            "timestamp": 1798652738,
+            "date": "2026-12-30T17:45:38+00:00",
+            "price": 0.123843
         }
     ],
     "asset": "cardano",
     "timeframe": "recent",
     "days_included": 7,
-    "last_updated": "2026-12-30T17:30:36+00:00",
-    "entries_count": 424
+    "last_updated": "2026-12-30T17:45:38+00:00",
+    "entries_count": 425
 }
