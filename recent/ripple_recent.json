@@ -1999,11 +1999,16 @@
             "timestamp": 1798700449,
             "date": "2026-12-31T07:00:49+00:00",
             "price": 0.765701
+        },
+        {
+            "timestamp": 1798701335,
+            "date": "2026-12-31T07:15:35+00:00",
+            "price": 0.761701
         }
     ],
     "asset": "ripple",
     "timeframe": "recent",
     "days_included": 7,
-    "last_updated": "2026-12-31T07:00:49+00:00",
-    "entries_count": 400
+    "last_updated": "2026-12-31T07:15:35+00:00",
+    "entries_count": 401
 }
