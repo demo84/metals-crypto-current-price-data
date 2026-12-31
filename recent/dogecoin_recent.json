@@ -1919,11 +1919,16 @@
             "timestamp": 1798676137,
             "date": "2026-12-31T00:15:37+00:00",
             "price": 0.04687873
+        },
+        {
+            "timestamp": 1798677036,
+            "date": "2026-12-31T00:30:36+00:00",
+            "price": 0.04754137
         }
     ],
     "asset": "dogecoin",
     "timeframe": "recent",
     "days_included": 7,
-    "last_updated": "2026-12-31T00:15:37+00:00",
-    "entries_count": 384
+    "last_updated": "2026-12-31T00:30:36+00:00",
+    "entries_count": 385
 }
