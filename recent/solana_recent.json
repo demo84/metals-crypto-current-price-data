@@ -2139,11 +2139,16 @@
             "timestamp": 1798830044,
             "date": "2027-01-01T19:00:44+00:00",
             "price": 60.69
+        },
+        {
+            "timestamp": 1798831842,
+            "date": "2027-01-01T19:30:42+00:00",
+            "price": 60.71
         }
     ],
     "asset": "solana",
     "timeframe": "recent",
     "days_included": 7,
-    "last_updated": "2027-01-01T19:00:44+00:00",
-    "entries_count": 428
+    "last_updated": "2027-01-01T19:30:42+00:00",
+    "entries_count": 429
 }
