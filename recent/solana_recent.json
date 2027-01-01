@@ -1984,11 +1984,16 @@
             "timestamp": 1798781436,
             "date": "2027-01-01T05:30:36+00:00",
             "price": 59.88
+        },
+        {
+            "timestamp": 1798783236,
+            "date": "2027-01-01T06:00:36+00:00",
+            "price": 59.84
         }
     ],
     "asset": "solana",
     "timeframe": "recent",
     "days_included": 7,
-    "last_updated": "2027-01-01T05:30:36+00:00",
-    "entries_count": 397
+    "last_updated": "2027-01-01T06:00:36+00:00",
+    "entries_count": 398
 }
