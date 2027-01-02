@@ -2014,11 +2014,16 @@
             "timestamp": 1798877735,
             "date": "2027-01-02T08:15:35+00:00",
             "price": 57.42
+        },
+        {
+            "timestamp": 1798879535,
+            "date": "2027-01-02T08:45:35+00:00",
+            "price": 57.37
         }
     ],
     "asset": "solana",
     "timeframe": "recent",
     "days_included": 7,
-    "last_updated": "2027-01-02T08:15:35+00:00",
-    "entries_count": 403
+    "last_updated": "2027-01-02T08:45:35+00:00",
+    "entries_count": 404
 }
