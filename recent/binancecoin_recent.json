@@ -1929,11 +1929,16 @@
             "timestamp": 1798851636,
             "date": "2027-01-02T01:00:36+00:00",
             "price": 444.82
+        },
+        {
+            "timestamp": 1798853436,
+            "date": "2027-01-02T01:30:36+00:00",
+            "price": 447.13
         }
     ],
     "asset": "binancecoin",
     "timeframe": "recent",
     "days_included": 7,
-    "last_updated": "2027-01-02T01:00:36+00:00",
-    "entries_count": 386
+    "last_updated": "2027-01-02T01:30:36+00:00",
+    "entries_count": 387
 }
